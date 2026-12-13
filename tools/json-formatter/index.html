@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JSON Formatter | ABANG TOOLS</title><meta name="description" content="Beautify, minify and validate JSON, with clear error messages."><link rel="canonical" href="https://tools.abangadekganteng.my.id/tools/json-formatter/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ABANG TOOLS"><meta property="og:title" content="JSON Formatter | ABANG TOOLS"><meta property="og:description" content="Beautify, minify and validate JSON, with clear error messages."><meta property="og:url" content="https://tools.abangadekganteng.my.id/tools/json-formatter/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="JSON Formatter | ABANG TOOLS"><meta name="twitter:description" content="Beautify, minify and validate JSON, with clear error messages.">
+<style>
+:root{--bg:#000;--p:#a855f7;--p2:#7c3aed;--t:#fff;--t2:#a1a1aa;--card:#111;--bd:#27272a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--t);font:14px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}h1,h2,h3{margin:0;line-height:1.25}h3{font-size:15px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--bd)}
+nav{display:flex;align-items:center;gap:16px;min-height:52px}
+.logo{font-weight:700;letter-spacing:.5px;white-space:nowrap}.logo b{color:var(--p)}
+.links{margin-left:auto;display:flex;gap:16px;color:var(--t2);overflow-x:auto;white-space:nowrap}.links a:hover{color:var(--t)}
+.hero{padding:56px 0 32px;text-align:center}.hero h1{font-size:clamp(26px,5vw,40px)}
+.hero p{color:var(--t2);max-width:520px;margin:12px auto}
+.search{display:flex;gap:8px;max-width:520px;margin:20px auto 12px}.search input{flex:1}
+.count{color:var(--t2);font-size:12px}
+input,select,textarea,button{font:inherit;color:var(--t);background:#0a0a0a;border:1px solid var(--bd);border-radius:8px;padding:8px 10px;min-height:38px}
+textarea{width:100%;min-height:160px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--p);outline-offset:1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--p2);border:1px solid var(--p2);color:#fff;cursor:pointer;border-radius:8px;padding:8px 12px;font-size:13px}
+.btn:hover{background:var(--p);border-color:var(--p)}.btn.ghost{background:transparent;border-color:var(--bd)}.btn.ghost:hover{border-color:var(--p)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{border-radius:999px;cursor:pointer;font-size:13px;padding:4px 12px;min-height:0}.chip.on{background:var(--p2);border-color:var(--p2)}
+section{padding:24px 0}section>h2{font-size:18px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px;transition:border-color .2s}.card:hover{border-color:var(--p)}
+.card p{margin:0;color:var(--t2);flex:1}.row{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.card svg{color:var(--p)}.tag{font-size:11px;color:var(--t2);border:1px solid var(--bd);border-radius:999px;padding:0 8px}
+.empty{color:var(--t2);text-align:center;padding:32px}
+footer{border-top:1px solid var(--bd);margin-top:32px;padding:24px 0;color:var(--t2);font-size:13px}.fl{display:flex;gap:16px;flex-wrap:wrap;margin:8px 0}
+.crumb{color:var(--t2);font-size:12px;padding:16px 0 4px}.panel{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin:16px 0;display:grid;gap:12px}
+label{display:grid;gap:4px;color:var(--t2);font-size:12px}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.checks{display:flex;gap:14px;flex-wrap:wrap}.checks label{display:flex;align-items:center;gap:6px;color:var(--t);font-size:13px}
+.stat{background:#0a0a0a;border:1px solid var(--bd);border-radius:8px;padding:10px}.stat b{display:block;font-size:18px;color:var(--p)}.stat span{color:var(--t2);font-size:12px}
+.ok{color:#4ade80}.err{color:#f87171}.mono{font-family:ui-monospace,Menlo,monospace}
+#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--p2);padding:8px 14px;border-radius:8px}
+@media(max-width:600px){.hero{padding-top:32px}.search{flex-direction:column}.card .btn{flex:1}.links{gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "JSON Formatter", "description": "Beautify, minify and validate JSON, with clear error messages.", "url": "https://tools.abangadekganteng.my.id/tools/json-formatter/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any"}</script></head><body>
+<header><div class="wrap"><nav><a class="logo" href="https://tools.abangadekganteng.my.id/">ABANG <b>TOOLS</b></a><div class="links"><a href="https://tools.abangadekganteng.my.id/">Home</a><a href="https://tools.abangadekganteng.my.id/#tools">All Tools</a><a href="https://tools.abangadekganteng.my.id/#categories">Categories</a><a href="https://tools.abangadekganteng.my.id/#about">About</a><a href="https://tools.abangadekganteng.my.id/#q">Search</a></div></nav></div></header>
+<main class="wrap"><div class="crumb"><a href="https://tools.abangadekganteng.my.id/">Home</a> / <a href="https://tools.abangadekganteng.my.id/#tools">Tools</a> / JSON Formatter</div><h1>JSON Formatter</h1><p style="color:var(--t2)">Beautify, minify and validate JSON, with clear error messages.</p><div class="panel"><textarea id="i" class="mono" placeholder='{"hello":"world"}' aria-label="JSON input"></textarea>
+<div class="row"><span><button class="btn" id="b">Beautify</button> <button class="btn ghost" id="m">Minify</button> <button class="btn ghost" id="v">Validate</button></span><label>Indent<select id="ind"><option value="2">2 spaces</option><option value="4">4 spaces</option></select></label></div>
+<div id="msg" role="status"></div><textarea id="o" class="mono" readonly aria-label="Output"></textarea>
+<div class="row"><span><button class="btn ghost" id="c">Copy output</button> <button class="btn ghost" id="d">Download .json</button></span></div></div><div class="row"><button class="btn" id="dl">Download HTML</button><span class="count">Saves this tool as one standalone file that works offline.</span></div><section><h2>How to use</h2><p style="color:var(--t2)">Paste JSON, then choose Beautify, Minify or Validate. If the JSON is invalid, the error message says what the parser found. Copy the output or download it as a .json file.</p></section><section><h2>Privacy</h2><p style="color:var(--t2)">Everything runs in your browser. Nothing you enter is sent to a server or stored.</p></section><section><h2>Related tools</h2><div class="grid"><a class="card" href="https://tools.abangadekganteng.my.id/tools/password-generator/"><h3>Password Generator</h3><p>Create strong random passwords with the character types you choose.</p></a><a class="card" href="https://tools.abangadekganteng.my.id/tools/word-counter/"><h3>Word Counter</h3><p>Count words, characters, sentences and paragraphs, and estimate reading time.</p></a><a class="card" href="https://tools.abangadekganteng.my.id/tools/split-bill/"><h3>Split Bill Calculator</h3><p>Split a bill between friends, including tax and service charge.</p></a></div></section></main>
+<footer><div class="wrap"><b>ABANG TOOLS</b> - a digital utility platform by ABANGADEKGANTENG.<div class="fl"><a href="https://tools.abangadekganteng.my.id/#about">About</a><a href="https://tools.abangadekganteng.my.id/#tools">All Tools</a><a href="https://tools.abangadekganteng.my.id/privacy.html">Privacy Policy</a><a href="https://tools.abangadekganteng.my.id/">tools.abangadekganteng.my.id</a></div>&copy; ABANGADEKGANTENG. All Rights Reserved.</div></footer>
+<div id="toast" role="status" hidden></div><script>const $=i=>document.getElementById(i);
+const toast=m=>{const e=$('toast');e.textContent=m;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,1800)};
+const save=(txt,name,type)=>{const u=URL.createObjectURL(new Blob([txt],{type}));const a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
+const copy=async t=>{try{await navigator.clipboard.writeText(t);toast('Copied')}catch(e){toast('Copy is not available in this browser')}};
+function run(m){const e=$('msg');try{const j=JSON.parse($('i').value);if(m!=='v')$('o').value=m==='m'?JSON.stringify(j):JSON.stringify(j,null,+$('ind').value);e.className='ok';e.textContent='Valid JSON'}catch(x){e.className='err';e.textContent='Invalid JSON: '+x.message}}
+$('b').onclick=()=>run('b');$('m').onclick=()=>run('m');$('v').onclick=()=>run('v');
+$('c').onclick=()=>$('o').value?copy($('o').value):toast('Nothing to copy yet');
+$('d').onclick=()=>$('o').value?save($('o').value,'formatted.json','application/json'):toast('Nothing to download yet');
+$('dl').onclick=async()=>{let h;try{const r=await fetch(location.href);if(!r.ok)throw 0;h=await r.text()}catch(e){h='<!doctype html>\n'+document.documentElement.outerHTML}save(h,'abang-tools-json-formatter.html','text/html')};
+</script></body></html>
